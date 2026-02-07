@@ -38,8 +38,9 @@ export default function NewsList({ category }: Props) {
     setError(null);
 
     try {
-      const apiKey = process.env.NEXT_PUBLIC_NEWS_APIKEY;
-      const url = `https://gnews.io/api/v4/top-headlines?lang=en&topic=${category}&token=${apiKey}&max=${pageSize}&page=${page}`;
+      const url = `/api/news?category=${encodeURIComponent(
+        category
+      )}&page=${page}&pageSize=${pageSize}`;
       const res = await fetch(url);
       const data = await res.json();
 
