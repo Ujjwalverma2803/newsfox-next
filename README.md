@@ -1,4 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NewsFox
+
+A modern news aggregation application built with Next.js, TypeScript, and cutting-edge web technologies.
+
+🔗 **Live Demo:** https://newsfox-next.vercel.app/
+
+## Topics
+`news-aggregation` `nextjs` `typescript` `react` `vercel` `pwa` `real-time` `news-api`
+
+## About
+
+NewsFox is a sleek and responsive news aggregation platform that brings the latest news from around the world right to your fingertips. Built with a focus on performance and user experience, it leverages modern web technologies to deliver fast, reliable news updates.
+
+## Tech Stack
+
+- **Frontend Framework:** [Next.js](https://nextjs.org) - React framework for production
+- **Language:** TypeScript (94.8%) - Type-safe JavaScript
+- **Styling:** CSS (1.6%) - Clean, responsive design
+- **JavaScript:** (3.6%) - Enhanced interactivity
+- **Deployment:** [Vercel](https://vercel.com) - Optimized for Next.js
 
 ## Getting Started
 
@@ -31,6 +50,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+---
+
+**Live Application:** https://newsfox-next.vercel.app/
